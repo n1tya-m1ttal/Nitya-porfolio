@@ -1300,7 +1300,7 @@
       </div>
       <div class="hero-fact">
         <span>Selected case studies</span>
-        <strong>Battery Cooling &amp; Electrospray</strong>
+        <strong>Battery Cooling, Sprays &amp; Pipe Flow</strong>
       </div>
     </div>
 
@@ -1368,13 +1368,14 @@
         <div class="section-heading">
           <p class="eyebrow">Selected work</p>
           <h2 id="projects-title">
-            Two studies. One approach:<br>
+            Three studies. One approach:<br>
             <em>make the physics visible.</em>
           </h2>
           <p class="section-lede">
-            University projects spanning battery thermal management and
-            electrohydrodynamic spray modelling, with expandable notes on
-            methods and individual contributions.
+            Three university projects spanning battery thermal management,
+            electrohydrodynamic spray modelling, and turbulent constricted
+            pipe flow—highlighting technical contributions, numerical
+            validation, and quantified engineering results.
           </p>
         </div>
 
@@ -1566,6 +1567,139 @@
               <a
                 class="text-link"
                 href="electrospray-cross-flow-report.pdf"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Read the full report <span aria-hidden="true">↗</span>
+              </a>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-visual">
+              <img
+                class="project-media-contain"
+                src="constricted-pipe-flow-cover.png"
+                alt="Turbulent viscosity ratio downstream of orifice plates with diameter ratios of 0.41 and 0.62"
+                loading="lazy"
+                decoding="async"
+              >
+            </div>
+
+            <div class="project-content">
+              <div class="project-topline">
+                <span>Project 03 · Turbulence modelling</span>
+                <time datetime="2026-12-16">16 December 2026</time>
+              </div>
+
+              <h3>Constricted Pipe Flow: Orifice-Plate CFD Study</h3>
+
+              <p class="project-description">
+                Co-developed an 18-case STAR-CCM+ study with Ella Majasuo
+                to quantify how orifice size and turbulence closure affect
+                pressure loss, discharge coefficient, and recirculation.
+                The smaller orifice produced approximately seven times the
+                loss coefficient, while standard k–ε overpredicted the
+                discharge coefficient by 8–14%.
+              </p>
+
+              <p class="project-collaborators">
+                Lund University · MVKN90 · With Ella Majasuo
+              </p>
+
+              <ul class="tag-list" aria-label="Project tools and methods">
+                <li>STAR-CCM+</li>
+                <li>Axisymmetric RANS</li>
+                <li>SST k–ω</li>
+                <li>EB-RSM</li>
+              </ul>
+
+              <div class="metrics-grid" aria-label="Key project results">
+                <div class="metric">
+                  <strong>≈7×</strong>
+                  <span>
+                    Higher loss coefficient for β = 0.41 than for β = 0.62
+                  </span>
+                </div>
+
+                <div class="metric">
+                  <strong>8–14%</strong>
+                  <span>
+                    Discharge-coefficient overprediction by standard k–ε
+                  </span>
+                </div>
+
+                <div class="metric">
+                  <strong>≈4×</strong>
+                  <span>
+                    Peak turbulent viscosity ratio for the smaller orifice
+                  </span>
+                </div>
+
+                <div class="metric">
+                  <strong>&lt;0.5%</strong>
+                  <span>
+                    Change in meter Δp and discharge coefficient after
+                    further mesh refinement
+                  </span>
+                </div>
+              </div>
+
+              <details class="project-details">
+                <summary>Contribution, validation &amp; key findings</summary>
+                <div class="details-content">
+                  <p>
+                    Working in a two-person team, I contributed to a shared
+                    CFD workflow covering simulation setup, mesh-sensitivity
+                    assessment, post-processing, and interpretation of the
+                    turbulence-model results.
+                  </p>
+
+                  <ul>
+                    <li>
+                      Co-developed an 18-case simulation matrix covering
+                      diameter ratios of β = 0.41 and β = 0.62, Reynolds
+                      numbers from 10,000 to 55,000, and standard k–ε,
+                      SST k–ω, and EB-RSM turbulence models.
+                    </li>
+                    <li>
+                      Evaluated wall-pressure distributions, pressure loss,
+                      discharge coefficient, vena-contracta position, and
+                      reattachment length to connect turbulence-model
+                      behaviour with engineering-relevant quantities.
+                    </li>
+                    <li>
+                      Assessed numerical reliability using meshes of
+                      approximately 105,000, 196,000, and 318,000 cells,
+                      together with comparisons against published PIV and
+                      RANS studies and the Blasius pipe-friction correlation.
+                    </li>
+                  </ul>
+
+                  <p>
+                    The selected 196,288-cell mesh predicted meter pressure
+                    difference and discharge coefficient within 0.5% of the
+                    finest mesh. SST k–ω and EB-RSM produced closely aligned
+                    discharge coefficients of 0.620–0.654, whereas standard
+                    k–ε underpredicted pressure loss and, for β = 0.41 at
+                    Re ≥ 25,000, predicted roughly twice the recirculation
+                    length of SST k–ω.
+                  </p>
+
+                  <p>
+                    Orifice diameter had a greater influence than Reynolds
+                    number across the studied range. For β = 0.41, the
+                    wall-pressure minimum—and therefore the preferred
+                    downstream pressure-tap location—was approximately one
+                    pipe diameter behind the plate, moving closer to the
+                    plate for β = 0.62.
+                  </p>
+                </div>
+              </details>
+
+              <a
+                class="text-link"
+                href="MVKN90__Turbulence_project.pdf"
                 target="_blank"
                 rel="noopener noreferrer"
               >
